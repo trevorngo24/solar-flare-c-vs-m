@@ -1,0 +1,14 @@
+Exp2 train/test sizes 113 64
+Exp2 All 120: train TSS 1.00  test TSS 0.11
+Exp2 Top 3: train TSS 0.74  test TSS 0.78
+Exp2 Top 5: train TSS 0.74  test TSS 0.77
+npz keys ['X', 'y']
+Exp3 split 113 64 C/M train 69 44
+Exp3 MiniRocket original: recall 0.86 FAR 0.14 TSS 0.72
+Exp3 DrCIF original: recall 1.00 FAR 1.00 TSS 0.00
+Exp3 kNN original (undersampled): recall 1.00 FAR 0.94 TSS 0.06
+Exp3 DrCIF no class weights: recall 1.00 FAR 1.00 TSS 0.00
+Exp3 kNN all training files (no undersampling): recall 1.00 FAR 0.92 TSS 0.08
+Exp3 MiniRocket level removed: recall 0.18 FAR 0.03 TSS 0.15
+Exp3 DrCIF level removed: recall 0.29 FAR 0.36 TSS -0.08
+Exp3 kNN level removed: recall 0.46 FAR 0.44 TSS 0.02

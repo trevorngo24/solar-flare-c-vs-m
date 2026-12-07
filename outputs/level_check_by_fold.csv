@@ -1,0 +1,25 @@
+model,fold,condition,TSS,recall,far
+Catch22 (2k sample),1,level removed,0.3929,0.6069,0.214
+Catch22 (2k sample),2,level removed,0.4429,0.6345,0.1916
+Catch22 (2k sample),3,level removed,0.4025,0.7107,0.3082
+Catch22 (2k sample),4,level removed,0.4837,0.6867,0.203
+Catch22 (2k sample),1,original,0.3869,0.5853,0.1984
+Catch22 (2k sample),2,original,0.4637,0.6367,0.173
+Catch22 (2k sample),3,original,0.3953,0.632,0.2367
+Catch22 (2k sample),4,original,0.4894,0.6635,0.1741
+Catch22 (2k sample),1,z-normalized,0.3892,0.6308,0.2416
+Catch22 (2k sample),2,z-normalized,0.3606,0.5832,0.2226
+Catch22 (2k sample),3,z-normalized,0.3579,0.7353,0.3774
+Catch22 (2k sample),4,z-normalized,0.4842,0.7622,0.278
+MiniRocket (2k sample),1,level removed,0.3356,0.5821,0.2466
+MiniRocket (2k sample),2,level removed,0.2174,0.4597,0.2422
+MiniRocket (2k sample),3,level removed,0.3509,0.6517,0.3008
+MiniRocket (2k sample),4,level removed,0.3773,0.6266,0.2493
+MiniRocket (2k sample),1,original,0.3176,0.547,0.2294
+MiniRocket (2k sample),2,original,0.2902,0.4968,0.2066
+MiniRocket (2k sample),3,original,0.3514,0.5871,0.2357
+MiniRocket (2k sample),4,original,0.3471,0.5768,0.2297
+MiniRocket (2k sample),1,z-normalized,0.1777,0.5008,0.3231
+MiniRocket (2k sample),2,z-normalized,0.1322,0.4661,0.3339
+MiniRocket (2k sample),3,z-normalized,0.1787,0.5344,0.3557
+MiniRocket (2k sample),4,z-normalized,0.2311,0.5442,0.3131
