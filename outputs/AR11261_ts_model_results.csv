@@ -1,0 +1,4 @@
+model,M caught,C wrongly called M,TSS
+MiniRocket,0.857,0.139,0.718
+DrCIF,1.0,1.0,0.0
+k-NN (DTW),1.0,0.944,0.056

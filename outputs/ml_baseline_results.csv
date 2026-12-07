@@ -1,0 +1,11 @@
+,,TSS,TSS,Caught,Caught,False alarm %,False alarm %,HSS2,HSS2,Accuracy,Accuracy
+,,mean,std,mean,std,mean,std,mean,std,mean,std
+model,split,,,,,,,,,,
+Always 'no flare',Random split,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.983,0.0
+Always 'no flare',Sunspot split,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.983,0.002
+Logistic regression,Random split,0.912,0.003,0.982,0.005,0.069,0.002,0.309,0.007,0.932,0.002
+Logistic regression,Sunspot split,0.737,0.108,0.803,0.107,0.066,0.008,0.267,0.055,0.932,0.008
+Random forest,Random split,0.915,0.011,0.915,0.011,0.001,0.0,0.931,0.01,0.998,0.0
+Random forest,Sunspot split,0.081,0.07,0.085,0.073,0.004,0.003,0.111,0.076,0.98,0.003
+SVM,Random split,0.921,0.004,0.995,0.003,0.074,0.003,0.298,0.01,0.927,0.003
+SVM,Sunspot split,0.583,0.143,0.652,0.147,0.068,0.01,0.209,0.043,0.927,0.01

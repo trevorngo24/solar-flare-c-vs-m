@@ -1,0 +1,577 @@
+parameter,statistic,meaning,importance
+ABSNJZH,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.01471
+R_VALUE,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.01439
+R_VALUE,Mean,average value (level),0.01258
+ABSNJZH,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.01251
+SAVNCPP,Mean,average value (level),0.01202
+ABSNJZH,DN_HistogramMode_5,most common value (level),0.01146
+ABSNJZH,Mean,average value (level),0.01114
+ABSNJZH,DN_HistogramMode_10,most common value (finer bins),0.01088
+ABSNJZH,MD_hrv_classic_pnn40,share of big jumps between readings,0.01071
+SAVNCPP,StandardDeviation,how much it varies,0.01049
+SAVNCPP,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.01035
+R_VALUE,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00986
+ABSNJZH,StandardDeviation,how much it varies,0.00958
+TOTUSJH,DN_HistogramMode_5,most common value (level),0.00952
+TOTUSJH,DN_HistogramMode_10,most common value (finer bins),0.00951
+TOTUSJH,Mean,average value (level),0.00942
+ABSNJZH,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00843
+SAVNCPP,DN_HistogramMode_10,most common value (finer bins),0.0079
+R_VALUE,DN_HistogramMode_5,most common value (level),0.00787
+R_VALUE,DN_HistogramMode_10,most common value (finer bins),0.00786
+TOTPOT,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.0074
+TOTPOT,Mean,average value (level),0.00705
+TOTBSQ,DN_HistogramMode_10,most common value (finer bins),0.00694
+SAVNCPP,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00686
+R_VALUE,MD_hrv_classic_pnn40,share of big jumps between readings,0.00681
+TOTUSJH,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00649
+USFLUX,Mean,average value (level),0.00639
+TOTPOT,DN_HistogramMode_10,most common value (finer bins),0.00622
+SAVNCPP,DN_HistogramMode_5,most common value (level),0.00604
+SAVNCPP,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00601
+TOTUSJZ,DN_HistogramMode_5,most common value (level),0.00592
+TOTUSJZ,Mean,average value (level),0.00592
+MEANALP,Mean,average value (level),0.0059
+TOTUSJH,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00556
+R_VALUE,StandardDeviation,how much it varies,0.00552
+TOTBSQ,Mean,average value (level),0.00541
+MEANJZH,DN_HistogramMode_10,most common value (finer bins),0.0054
+MEANALP,DN_HistogramMode_5,most common value (level),0.00539
+MEANJZH,Mean,average value (level),0.00538
+TOTPOT,DN_HistogramMode_5,most common value (level),0.00536
+MEANPOT,DN_HistogramMode_10,most common value (finer bins),0.00531
+MEANJZH,DN_HistogramMode_5,most common value (level),0.00524
+MEANALP,DN_HistogramMode_10,most common value (finer bins),0.00511
+USFLUX,DN_HistogramMode_10,most common value (finer bins),0.00496
+TOTUSJH,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00489
+TOTFY,Mean,average value (level),0.00467
+MEANPOT,Mean,average value (level),0.00464
+TOTFY,DN_HistogramMode_10,most common value (finer bins),0.00449
+EPSY,Mean,average value (level),0.00433
+TOTUSJZ,DN_HistogramMode_10,most common value (finer bins),0.00424
+EPSY,DN_HistogramMode_10,most common value (finer bins),0.00423
+EPSY,DN_HistogramMode_5,most common value (level),0.00416
+MEANPOT,DN_HistogramMode_5,most common value (level),0.00415
+TOTFY,DN_HistogramMode_5,most common value (level),0.00406
+R_VALUE,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00393
+MEANGBH,DN_HistogramMode_10,most common value (finer bins),0.00393
+MEANGBH,Mean,average value (level),0.0039
+MEANJZD,Mean,average value (level),0.00388
+TOTFX,Mean,average value (level),0.00388
+SHRGT45,DN_HistogramMode_10,most common value (finer bins),0.00384
+TOTBSQ,DN_HistogramMode_5,most common value (level),0.00378
+USFLUX,DN_HistogramMode_5,most common value (level),0.00377
+TOTFZ,DN_HistogramMode_5,most common value (level),0.00367
+SHRGT45,DN_HistogramMode_5,most common value (level),0.00366
+SAVNCPP,MD_hrv_classic_pnn40,share of big jumps between readings,0.00366
+MEANJZH,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00365
+TOTFZ,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00365
+TOTFX,DN_HistogramMode_10,most common value (finer bins),0.00363
+MEANGBH,DN_HistogramMode_5,most common value (level),0.00361
+TOTFX,DN_HistogramMode_5,most common value (level),0.00352
+EPSX,DN_HistogramMode_10,most common value (finer bins),0.00351
+TOTFZ,Mean,average value (level),0.00347
+TOTBSQ,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00343
+MEANJZH,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00342
+SHRGT45,Mean,average value (level),0.00338
+EPSX,Mean,average value (level),0.00337
+EPSZ,DN_HistogramMode_5,most common value (level),0.00336
+MEANPOT,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00335
+EPSZ,Mean,average value (level),0.00334
+MEANJZD,DN_HistogramMode_10,most common value (finer bins),0.00333
+MEANGBZ,Mean,average value (level),0.00328
+MEANJZD,DN_HistogramMode_5,most common value (level),0.00319
+TOTFZ,DN_HistogramMode_10,most common value (finer bins),0.00316
+TOTPOT,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.0031
+EPSZ,DN_HistogramMode_10,most common value (finer bins),0.00307
+TOTFY,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00305
+EPSX,DN_HistogramMode_5,most common value (level),0.00304
+MEANGBZ,DN_HistogramMode_10,most common value (finer bins),0.00303
+TOTPOT,StandardDeviation,how much it varies,0.00303
+MEANALP,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00299
+MEANSHR,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00297
+TOTFX,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00296
+TOTFX,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00295
+R_VALUE,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00292
+MEANGBT,Mean,average value (level),0.00291
+TOTFZ,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.0029
+TOTUSJZ,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00288
+MEANPOT,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00285
+MEANGAM,DN_HistogramMode_10,most common value (finer bins),0.00281
+MEANGBT,DN_HistogramMode_10,most common value (finer bins),0.00281
+MEANSHR,DN_HistogramMode_10,most common value (finer bins),0.00278
+MEANSHR,DN_HistogramMode_5,most common value (level),0.00278
+EPSZ,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00277
+TOTUSJH,StandardDeviation,how much it varies,0.00275
+TOTPOT,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.0027
+MEANSHR,Mean,average value (level),0.00267
+EPSY,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00265
+MEANJZH,MD_hrv_classic_pnn40,share of big jumps between readings,0.00263
+MEANGBZ,DN_HistogramMode_5,most common value (level),0.00262
+EPSZ,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00261
+MEANGBT,DN_HistogramMode_5,most common value (level),0.00261
+MEANGAM,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00257
+MEANALP,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00256
+MEANGAM,DN_HistogramMode_5,most common value (level),0.00256
+USFLUX,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00256
+MEANJZH,StandardDeviation,how much it varies,0.00255
+MEANGAM,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00251
+USFLUX,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00248
+MEANGAM,Mean,average value (level),0.00246
+TOTUSJZ,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00243
+MEANGBT,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.0024
+MEANGBZ,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00239
+TOTBSQ,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00234
+TOTUSJZ,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00233
+MEANGBT,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00228
+EPSX,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00227
+TOTBSQ,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00225
+MEANJZH,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00225
+MEANGBH,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00222
+SHRGT45,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00222
+TOTFY,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00221
+MEANJZD,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00219
+ABSNJZH,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00218
+SHRGT45,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00218
+MEANGBH,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00218
+MEANGBZ,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00217
+TOTBSQ,StandardDeviation,how much it varies,0.00214
+EPSX,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00211
+TOTBSQ,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00206
+TOTPOT,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00206
+MEANSHR,FC_LocalSimple_mean3_stderr,noisiness (3-point prediction error),0.00205
+TOTUSJH,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00205
+USFLUX,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00201
+MEANGAM,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00199
+TOTFX,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00197
+SHRGT45,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00196
+EPSY,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00193
+TOTFX,StandardDeviation,how much it varies,0.00191
+MEANJZD,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.0019
+EPSY,CO_Embed2_Dist_tau_d_expfit_meandiff,shape of its trajectory,0.00187
+MEANALP,StandardDeviation,how much it varies,0.00185
+TOTFZ,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00185
+MEANALP,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00182
+EPSY,StandardDeviation,how much it varies,0.0018
+TOTFZ,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00179
+EPSX,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00178
+TOTUSJZ,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00178
+SAVNCPP,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00177
+MEANPOT,StandardDeviation,how much it varies,0.00177
+TOTFY,StandardDeviation,how much it varies,0.00173
+EPSZ,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00173
+TOTFY,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00173
+USFLUX,StandardDeviation,how much it varies,0.00173
+MEANSHR,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00172
+MEANPOT,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.0017
+MEANJZH,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.0017
+TOTUSJZ,StandardDeviation,how much it varies,0.00169
+TOTBSQ,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00166
+MEANALP,MD_hrv_classic_pnn40,share of big jumps between readings,0.00166
+MEANGBH,MD_hrv_classic_pnn40,share of big jumps between readings,0.00166
+USFLUX,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00166
+MEANGBT,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00165
+MEANGBZ,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00165
+TOTFX,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00164
+EPSY,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00163
+TOTFY,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00161
+MEANJZD,StandardDeviation,how much it varies,0.00159
+TOTFZ,StandardDeviation,how much it varies,0.00158
+TOTFZ,MD_hrv_classic_pnn40,share of big jumps between readings,0.00157
+MEANPOT,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00157
+EPSX,StandardDeviation,how much it varies,0.00157
+MEANSHR,MD_hrv_classic_pnn40,share of big jumps between readings,0.00156
+MEANJZD,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00154
+MEANGBT,MD_hrv_classic_pnn40,share of big jumps between readings,0.00154
+MEANJZD,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00153
+SHRGT45,MD_hrv_classic_pnn40,share of big jumps between readings,0.00151
+TOTPOT,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.0015
+TOTFZ,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00149
+MEANGBT,StandardDeviation,how much it varies,0.00145
+EPSX,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00145
+EPSY,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00144
+MEANGBZ,MD_hrv_classic_pnn40,share of big jumps between readings,0.00143
+MEANALP,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00143
+MEANGBZ,StandardDeviation,how much it varies,0.00142
+TOTUSJH,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00139
+R_VALUE,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00139
+MEANGAM,MD_hrv_classic_pnn40,share of big jumps between readings,0.00138
+MEANGBZ,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00137
+MEANGAM,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00137
+EPSZ,StandardDeviation,how much it varies,0.00134
+TOTFX,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00133
+USFLUX,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00133
+MEANGBT,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00132
+MEANPOT,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00132
+TOTFX,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00131
+MEANGBH,CO_trev_1_num,rises vs. falls differ (time asymmetry),0.00131
+MEANGAM,StandardDeviation,how much it varies,0.00131
+TOTUSJH,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00131
+TOTPOT,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00129
+TOTUSJH,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00129
+EPSZ,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00128
+TOTBSQ,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00128
+EPSZ,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00127
+TOTUSJZ,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00127
+MEANGBH,StandardDeviation,how much it varies,0.00126
+MEANGAM,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00125
+MEANJZD,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00125
+MEANGBH,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00125
+EPSY,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00125
+TOTPOT,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00124
+ABSNJZH,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00123
+SAVNCPP,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00123
+TOTFY,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00122
+TOTUSJH,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00122
+MEANSHR,StandardDeviation,how much it varies,0.00121
+SHRGT45,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00121
+TOTFY,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.0012
+TOTFX,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00118
+SHRGT45,CO_f1ecac,how long it 'remembers' past values,0.00118
+EPSX,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00118
+TOTUSJZ,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00118
+MEANALP,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00117
+EPSY,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00117
+MEANGAM,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00117
+SHRGT45,StandardDeviation,how much it varies,0.00117
+SAVNCPP,CO_f1ecac,how long it 'remembers' past values,0.00117
+MEANGBH,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00117
+SAVNCPP,SB_MotifThree_quantile_hh,pattern complexity,0.00116
+TOTPOT,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00116
+MEANGBH,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00116
+R_VALUE,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00116
+MEANSHR,SP_Summaries_welch_rect_area_5_1,share of slow variation,0.00115
+EPSX,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00114
+MEANJZH,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00113
+EPSX,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00113
+EPSZ,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00112
+MEANGBT,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00111
+MEANGBZ,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00111
+TOTFY,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.0011
+TOTFZ,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.0011
+TOTUSJZ,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.0011
+TOTBSQ,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00109
+SHRGT45,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00109
+MEANSHR,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00109
+EPSZ,MD_hrv_classic_pnn40,share of big jumps between readings,0.00108
+MEANJZD,CO_f1ecac,how long it 'remembers' past values,0.00108
+R_VALUE,CO_f1ecac,how long it 'remembers' past values,0.00108
+USFLUX,CO_f1ecac,how long it 'remembers' past values,0.00107
+MEANPOT,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00107
+R_VALUE,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00106
+USFLUX,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00106
+MEANJZD,MD_hrv_classic_pnn40,share of big jumps between readings,0.00106
+TOTFX,CO_f1ecac,how long it 'remembers' past values,0.00106
+MEANSHR,CO_f1ecac,how long it 'remembers' past values,0.00106
+MEANJZH,CO_f1ecac,how long it 'remembers' past values,0.00105
+SAVNCPP,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00105
+TOTUSJZ,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00104
+TOTUSJH,CO_f1ecac,how long it 'remembers' past values,0.00104
+MEANGBZ,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00104
+MEANGBT,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00103
+TOTFZ,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00103
+EPSZ,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00103
+SHRGT45,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00103
+EPSY,CO_f1ecac,how long it 'remembers' past values,0.00102
+TOTUSJZ,CO_f1ecac,how long it 'remembers' past values,0.00101
+MEANGBZ,CO_f1ecac,how long it 'remembers' past values,0.00101
+MEANJZH,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00101
+MEANJZD,SB_MotifThree_quantile_hh,pattern complexity,0.00101
+MEANALP,CO_f1ecac,how long it 'remembers' past values,0.00101
+TOTUSJZ,MD_hrv_classic_pnn40,share of big jumps between readings,0.001
+TOTUSJH,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00099
+MEANSHR,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00099
+TOTBSQ,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00099
+USFLUX,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00099
+MEANGBZ,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00099
+SHRGT45,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00098
+TOTUSJZ,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00098
+SAVNCPP,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00098
+MEANSHR,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00098
+MEANALP,SB_MotifThree_quantile_hh,pattern complexity,0.00097
+MEANGBT,CO_f1ecac,how long it 'remembers' past values,0.00097
+ABSNJZH,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00096
+TOTFZ,CO_f1ecac,how long it 'remembers' past values,0.00096
+EPSY,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00095
+EPSZ,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00095
+ABSNJZH,CO_f1ecac,how long it 'remembers' past values,0.00095
+MEANSHR,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00095
+SHRGT45,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00095
+EPSX,CO_f1ecac,how long it 'remembers' past values,0.00095
+MEANGBT,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00094
+MEANSHR,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00094
+MEANGAM,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00094
+MEANJZH,SB_MotifThree_quantile_hh,pattern complexity,0.00094
+SAVNCPP,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00094
+R_VALUE,CO_FirstMin_ac,time scale of repeating ups and downs,0.00094
+MEANJZH,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00094
+MEANGAM,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00093
+ABSNJZH,CO_FirstMin_ac,time scale of repeating ups and downs,0.00093
+ABSNJZH,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00092
+TOTFZ,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00092
+MEANALP,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00092
+MEANPOT,CO_f1ecac,how long it 'remembers' past values,0.00092
+R_VALUE,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00091
+EPSZ,CO_f1ecac,how long it 'remembers' past values,0.00091
+R_VALUE,SB_MotifThree_quantile_hh,pattern complexity,0.00091
+TOTFY,CO_f1ecac,how long it 'remembers' past values,0.00091
+SAVNCPP,CO_FirstMin_ac,time scale of repeating ups and downs,0.00091
+MEANGAM,CO_f1ecac,how long it 'remembers' past values,0.0009
+MEANALP,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.0009
+MEANJZH,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.0009
+TOTFY,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.0009
+MEANALP,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.0009
+ABSNJZH,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.0009
+SHRGT45,SB_MotifThree_quantile_hh,pattern complexity,0.00089
+EPSY,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00089
+MEANGAM,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00088
+TOTFY,SB_MotifThree_quantile_hh,pattern complexity,0.00088
+ABSNJZH,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00088
+USFLUX,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00088
+TOTFY,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00087
+ABSNJZH,SB_MotifThree_quantile_hh,pattern complexity,0.00087
+TOTFZ,CO_FirstMin_ac,time scale of repeating ups and downs,0.00087
+MEANGBT,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00087
+TOTUSJH,CO_FirstMin_ac,time scale of repeating ups and downs,0.00086
+R_VALUE,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00085
+MEANJZD,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00085
+ABSNJZH,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00084
+TOTFZ,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00083
+TOTUSJH,SB_MotifThree_quantile_hh,pattern complexity,0.00083
+EPSZ,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00083
+MEANGBH,CO_f1ecac,how long it 'remembers' past values,0.00083
+TOTBSQ,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00083
+EPSY,MD_hrv_classic_pnn40,share of big jumps between readings,0.00083
+SHRGT45,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00083
+TOTFZ,SB_MotifThree_quantile_hh,pattern complexity,0.00083
+SAVNCPP,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00083
+USFLUX,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00083
+TOTPOT,CO_f1ecac,how long it 'remembers' past values,0.00082
+MEANSHR,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00082
+MEANGBZ,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00082
+EPSZ,SB_MotifThree_quantile_hh,pattern complexity,0.00082
+EPSZ,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00081
+MEANGBH,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00081
+MEANGAM,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00081
+TOTPOT,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00081
+MEANJZD,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00081
+SHRGT45,CO_FirstMin_ac,time scale of repeating ups and downs,0.0008
+EPSY,CO_FirstMin_ac,time scale of repeating ups and downs,0.0008
+EPSX,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00079
+MEANJZD,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00079
+TOTFX,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00079
+MEANPOT,CO_HistogramAMI_even_2_5,non-linear self-similarity,0.00079
+MEANPOT,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00079
+TOTFX,CO_FirstMin_ac,time scale of repeating ups and downs,0.00078
+MEANALP,CO_FirstMin_ac,time scale of repeating ups and downs,0.00078
+R_VALUE,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00078
+TOTUSJZ,SB_MotifThree_quantile_hh,pattern complexity,0.00077
+EPSZ,CO_FirstMin_ac,time scale of repeating ups and downs,0.00077
+MEANJZD,CO_FirstMin_ac,time scale of repeating ups and downs,0.00077
+TOTPOT,CO_FirstMin_ac,time scale of repeating ups and downs,0.00076
+MEANGBT,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00076
+TOTFX,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00076
+MEANALP,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00076
+EPSY,SB_MotifThree_quantile_hh,pattern complexity,0.00076
+TOTBSQ,CO_f1ecac,how long it 'remembers' past values,0.00076
+MEANJZH,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00076
+MEANGAM,SB_MotifThree_quantile_hh,pattern complexity,0.00076
+MEANGBH,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00076
+MEANGAM,CO_FirstMin_ac,time scale of repeating ups and downs,0.00076
+MEANGBZ,DN_OutlierInclude_n_001_mdrmd,when the lowest values occur,0.00075
+MEANSHR,CO_FirstMin_ac,time scale of repeating ups and downs,0.00075
+EPSX,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00075
+MEANGBH,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.00075
+MEANSHR,SB_MotifThree_quantile_hh,pattern complexity,0.00074
+MEANPOT,CO_FirstMin_ac,time scale of repeating ups and downs,0.00074
+R_VALUE,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00073
+MEANGBZ,CO_FirstMin_ac,time scale of repeating ups and downs,0.00072
+MEANJZH,CO_FirstMin_ac,time scale of repeating ups and downs,0.00072
+USFLUX,SB_MotifThree_quantile_hh,pattern complexity,0.00072
+TOTUSJZ,CO_FirstMin_ac,time scale of repeating ups and downs,0.00072
+EPSX,SB_MotifThree_quantile_hh,pattern complexity,0.00071
+TOTUSJH,MD_hrv_classic_pnn40,share of big jumps between readings,0.00071
+TOTFY,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00071
+EPSY,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00071
+TOTBSQ,CO_FirstMin_ac,time scale of repeating ups and downs,0.0007
+MEANPOT,DN_OutlierInclude_p_001_mdrmd,when the highest values occur,0.0007
+EPSY,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.0007
+SHRGT45,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.0007
+TOTFY,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00069
+MEANJZD,FC_LocalSimple_mean1_tauresrat,predictable from the previous value,0.00069
+TOTFX,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00069
+SHRGT45,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00069
+SAVNCPP,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00068
+EPSX,CO_FirstMin_ac,time scale of repeating ups and downs,0.00068
+TOTFY,CO_FirstMin_ac,time scale of repeating ups and downs,0.00068
+ABSNJZH,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00068
+TOTUSJH,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00067
+MEANJZH,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00067
+MEANGBH,SB_MotifThree_quantile_hh,pattern complexity,0.00067
+TOTPOT,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00066
+TOTPOT,SB_MotifThree_quantile_hh,pattern complexity,0.00066
+SAVNCPP,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00066
+TOTFX,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00066
+MEANGBT,CO_FirstMin_ac,time scale of repeating ups and downs,0.00066
+TOTFX,SB_MotifThree_quantile_hh,pattern complexity,0.00066
+MEANGBT,SB_MotifThree_quantile_hh,pattern complexity,0.00065
+MEANALP,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00065
+USFLUX,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00065
+MEANGBZ,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00065
+MEANGAM,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00065
+MEANJZD,SB_BinaryStats_diff_longstretch0,longest run of decreases,0.00065
+EPSX,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00064
+TOTBSQ,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00064
+MEANGBZ,SB_MotifThree_quantile_hh,pattern complexity,0.00064
+USFLUX,CO_FirstMin_ac,time scale of repeating ups and downs,0.00064
+MEANALP,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00063
+MEANPOT,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00062
+MEANJZD,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00062
+TOTPOT,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00061
+MEANGBT,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00061
+MEANPOT,SB_MotifThree_quantile_hh,pattern complexity,0.00061
+MEANGBH,CO_FirstMin_ac,time scale of repeating ups and downs,0.00061
+MEANSHR,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00061
+MEANGBZ,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.0006
+MEANPOT,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.0006
+EPSX,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.0006
+TOTFY,MD_hrv_classic_pnn40,share of big jumps between readings,0.0006
+TOTUSJZ,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.0006
+TOTFZ,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.0006
+TOTUSJZ,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.0006
+MEANJZH,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00059
+TOTUSJH,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00059
+EPSZ,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00059
+MEANGBT,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00058
+TOTBSQ,SB_MotifThree_quantile_hh,pattern complexity,0.00058
+USFLUX,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00058
+MEANGBH,SB_BinaryStats_mean_longstretch1,longest stretch above its average,0.00057
+TOTFZ,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00055
+MEANGBH,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00054
+SAVNCPP,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00051
+SAVNCPP,SP_Summaries_welch_rect_centroid,main frequency,0.0005
+TOTBSQ,IN_AutoMutualInfoStats_40_gaussian_fmmi,time scale of self-information,0.00048
+MEANJZD,SP_Summaries_welch_rect_centroid,main frequency,0.00048
+MEANPOT,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00048
+MEANJZD,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00047
+EPSY,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00046
+TOTUSJH,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00046
+MEANGBH,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00045
+R_VALUE,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00044
+MEANGBT,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00044
+ABSNJZH,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00043
+MEANJZH,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00042
+TOTFY,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00042
+MEANGBZ,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00041
+TOTUSJZ,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.0004
+USFLUX,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.0004
+MEANGAM,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.0004
+SHRGT45,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00039
+R_VALUE,SP_Summaries_welch_rect_centroid,main frequency,0.00039
+MEANALP,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00039
+TOTFX,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00038
+TOTFZ,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00037
+MEANSHR,SP_Summaries_welch_rect_centroid,main frequency,0.00037
+EPSX,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00036
+MEANSHR,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00035
+SHRGT45,SP_Summaries_welch_rect_centroid,main frequency,0.00035
+MEANPOT,MD_hrv_classic_pnn40,share of big jumps between readings,0.00034
+TOTPOT,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00033
+TOTUSJH,SP_Summaries_welch_rect_centroid,main frequency,0.00032
+MEANALP,SP_Summaries_welch_rect_centroid,main frequency,0.00031
+MEANJZD,PD_PeriodicityWang_th0_01,periodicity,0.0003
+ABSNJZH,SP_Summaries_welch_rect_centroid,main frequency,0.0003
+EPSZ,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.0003
+EPSX,MD_hrv_classic_pnn40,share of big jumps between readings,0.00029
+TOTBSQ,SB_TransitionMatrix_3ac_sumdiagcov,how predictable low/mid/high switches are,0.00028
+EPSX,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00027
+TOTFX,MD_hrv_classic_pnn40,share of big jumps between readings,0.00027
+EPSZ,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00026
+MEANGAM,SP_Summaries_welch_rect_centroid,main frequency,0.00025
+EPSY,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00025
+TOTFX,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00025
+MEANSHR,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00024
+TOTFZ,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00023
+MEANGBT,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00023
+MEANGBZ,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00023
+ABSNJZH,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00023
+MEANALP,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00023
+MEANJZH,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00023
+TOTFY,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00023
+SHRGT45,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00022
+MEANALP,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00022
+R_VALUE,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00022
+SHRGT45,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00022
+MEANGAM,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00022
+TOTUSJH,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00022
+MEANGAM,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00022
+USFLUX,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00022
+TOTBSQ,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00021
+MEANPOT,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00021
+R_VALUE,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00021
+TOTUSJZ,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00021
+ABSNJZH,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00021
+MEANJZD,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00021
+MEANGBH,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.00021
+TOTFX,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00021
+MEANJZH,SP_Summaries_welch_rect_centroid,main frequency,0.00021
+MEANGBZ,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00021
+EPSZ,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00021
+TOTPOT,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.0002
+MEANPOT,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.0002
+TOTUSJZ,SP_Summaries_welch_rect_centroid,main frequency,0.0002
+SAVNCPP,SC_FluctAnal_2_dfa_50_1_2_logi_prop_r1,fluctuation scaling (DFA),0.0002
+EPSX,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.0002
+EPSY,SP_Summaries_welch_rect_centroid,main frequency,0.0002
+MEANGBH,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.0002
+TOTBSQ,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.0002
+SAVNCPP,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00019
+TOTUSJZ,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00019
+MEANPOT,SP_Summaries_welch_rect_centroid,main frequency,0.00019
+MEANJZH,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00019
+TOTFZ,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00019
+TOTFY,SP_Summaries_welch_rect_centroid,main frequency,0.00018
+USFLUX,SP_Summaries_welch_rect_centroid,main frequency,0.00018
+USFLUX,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00018
+TOTUSJH,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00018
+MEANGBT,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00018
+MEANJZD,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00018
+TOTPOT,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00017
+MEANSHR,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00017
+EPSY,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00017
+TOTFY,SC_FluctAnal_2_rsrangefit_50_1_logi_prop_r1,fluctuation scaling (range),0.00017
+TOTFX,SP_Summaries_welch_rect_centroid,main frequency,0.00017
+MEANGBZ,SP_Summaries_welch_rect_centroid,main frequency,0.00017
+TOTPOT,SP_Summaries_welch_rect_centroid,main frequency,0.00016
+MEANGBT,SP_Summaries_welch_rect_centroid,main frequency,0.00013
+EPSZ,SP_Summaries_welch_rect_centroid,main frequency,0.00013
+TOTFZ,SP_Summaries_welch_rect_centroid,main frequency,0.00013
+MEANGBH,SP_Summaries_welch_rect_centroid,main frequency,0.00013
+EPSX,SP_Summaries_welch_rect_centroid,main frequency,0.00013
+USFLUX,MD_hrv_classic_pnn40,share of big jumps between readings,0.00012
+SAVNCPP,PD_PeriodicityWang_th0_01,periodicity,0.00011
+TOTBSQ,SP_Summaries_welch_rect_centroid,main frequency,0.0001
+TOTBSQ,MD_hrv_classic_pnn40,share of big jumps between readings,8e-05
+R_VALUE,PD_PeriodicityWang_th0_01,periodicity,8e-05
+MEANALP,PD_PeriodicityWang_th0_01,periodicity,5e-05
+MEANJZH,PD_PeriodicityWang_th0_01,periodicity,5e-05
+ABSNJZH,PD_PeriodicityWang_th0_01,periodicity,4e-05
+MEANGBT,PD_PeriodicityWang_th0_01,periodicity,3e-05
+MEANGBZ,PD_PeriodicityWang_th0_01,periodicity,3e-05
+TOTPOT,MD_hrv_classic_pnn40,share of big jumps between readings,2e-05
+MEANGBH,PD_PeriodicityWang_th0_01,periodicity,2e-05
+MEANSHR,PD_PeriodicityWang_th0_01,periodicity,1e-05
+TOTUSJZ,PD_PeriodicityWang_th0_01,periodicity,1e-05
+TOTFZ,PD_PeriodicityWang_th0_01,periodicity,1e-05
+EPSY,PD_PeriodicityWang_th0_01,periodicity,0.0
+SHRGT45,PD_PeriodicityWang_th0_01,periodicity,0.0
+TOTPOT,PD_PeriodicityWang_th0_01,periodicity,0.0
+MEANGAM,PD_PeriodicityWang_th0_01,periodicity,0.0
+TOTUSJH,PD_PeriodicityWang_th0_01,periodicity,0.0
+MEANPOT,PD_PeriodicityWang_th0_01,periodicity,0.0
+TOTFX,PD_PeriodicityWang_th0_01,periodicity,0.0
+TOTFY,PD_PeriodicityWang_th0_01,periodicity,0.0
+EPSX,PD_PeriodicityWang_th0_01,periodicity,0.0
+USFLUX,PD_PeriodicityWang_th0_01,periodicity,0.0
+TOTBSQ,PD_PeriodicityWang_th0_01,periodicity,0.0
+EPSZ,PD_PeriodicityWang_th0_01,periodicity,0.0
