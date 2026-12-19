@@ -1,0 +1,20 @@
+Cross-validation TSS by fold (top three models):
+model        Catch22 (2k sample)  DrCIF   MUSE
+validate on                                   
+1                          0.387  0.340  0.385
+2                          0.464  0.412  0.382
+3                          0.395  0.366  0.396
+4                          0.489  0.474  0.377
+Catch22 (2k sample) minus DrCIF, per fold: [0.047, 0.052, 0.029, 0.015]  (4 of 4 folds higher)
+Catch22 (2k sample) minus MUSE, per fold: [0.002, 0.082, -0.001, 0.112]  (3 of 4 folds higher)
+DrCIF minus MUSE, per fold: [-0.045, 0.03, -0.03, 0.097]  (2 of 4 folds higher)
+
+Test TSS on partition 5 with a 95% interval (windows treated as independent):
+  Catch22                  TSS 0.392  95% interval 0.360 to 0.425  (+/- 0.032)
+  MiniRocket               TSS 0.352  95% interval 0.320 to 0.385  (+/- 0.033)
+  k-NN (DTW)               TSS 0.112  95% interval 0.080 to 0.144  (+/- 0.032)
+  DrCIF                    TSS 0.436  95% interval 0.404 to 0.467  (+/- 0.031)
+  MUSE                     TSS 0.421  95% interval 0.389 to 0.453  (+/- 0.032)
+  RDST                     TSS 0.321  95% interval 0.288 to 0.354  (+/- 0.033)
+  Catch22 (2k sample)      TSS 0.472  95% interval 0.441 to 0.503  (+/- 0.031)
+  MiniRocket (2k sample)   TSS 0.352  95% interval 0.320 to 0.385  (+/- 0.033)

@@ -118,12 +118,15 @@ The full list of references is in the paper.
 
 Thank you to Dr. Anli Ji for her guidance throughout this independent study. This work uses the SWAN-SF dataset, which is built from data from the Helioseismic and Magnetic Imager on NASA's Solar Dynamics Observatory and flare reports from NOAA's GOES satellites.
 
-## Extra checks (Section 5.6 of the paper)
+## Extra checks (Sections 5.2 to 6.2 of the paper)
 
-The `extra_checks/` folder holds three short scripts used to test explanations in the paper. Run them after the notebooks (they use `outputs/cache/`, which `SWAN-SF_all_regions_C_vs_M.ipynb` creates, and the AR 11261 files from Experiments 2 and 3).
+The `extra_checks/` folder holds six short scripts used to test explanations in the paper and to redraw two figures. Run them after the notebooks (they use `outputs/cache/`, which `SWAN-SF_all_regions_C_vs_M.ipynb` creates, and the AR 11261 files from Experiments 2 and 3).
 
 | Script | What it checks | Saved output |
 |---|---|---|
 | `level_check.py` | Repeats the Catch22 and MiniRocket cross-validation (2k sample) after removing each file's average, and after z-normalizing each file. Run `python level_check.py`, or one model/fold at a time: `python level_check.py Catch22 1 original` | `outputs/level_check_by_fold.csv`, `outputs/level_check_summary.csv` |
 | `ar11261_checks.py` | Experiment 2: training vs. test TSS (overfitting check). Experiment 3: the same models without imbalance treatment, and with each file's average removed. | `outputs/ar11261_checks_output.txt` |
 | `minirocket_offset_check.py` | How many MiniRocket features change when a constant is added to a series. | `outputs/minirocket_offset_check_output.txt` |
+| `ranking_check.py` | How close the top three models are (Section 5.4): fold-by-fold TSS differences and a 95% interval for each test TSS. Uses only the saved CSVs in `outputs/`, so it runs without the data. | `outputs/ranking_check_output.txt` |
+| `minirocket_cv_check.py` | Reruns the MiniRocket cross-validation on all undersampled training files with the installed aeon version, so it matches the aeon version of its final test. Needs `outputs/cache/`. | `outputs/minirocket_cv_check.csv` |
+| `redraw_experiment1_figures.py` | Redraws Figures 1 and 2 (Experiment 1) with the label "split by active region" (the notebook calls it the "sunspot split"). Uses only `outputs/ml_baseline_results.csv`. | `outputs/figure1_split_comparison.png`, `outputs/figure2_flagged_by_class.png` |
